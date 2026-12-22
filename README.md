@@ -15,6 +15,14 @@ background in battery chemistry, solid-state NMR and computational chemistry.
 
 ## Featured projects
 
+### SEI NMR Assignment Agent · [live demo](https://adot--sei-nmr-agent-web.us-east.modal.run)
+An LLM agent that automates my PhD workflow: given a battery's electrolyte and the peaks of a solid-state NMR
+spectrum of the solid electrolyte interphase, it finds which decomposition products explain them, with structures
+and literature sources for every candidate. Mistral tool calling over a curated reference library, formation rules
+and an nmrshiftdb2 fragment index; exact precision/recall evaluation against published assignments; FastAPI on Modal.
+Source code available on request.
+`Python` `Mistral` `tool calling` `FastAPI` `Modal` `RDKit` `evals`
+
 ### [LFP Cell Characterisation & 2-RC Model](https://github.com/wolfandbear/Li-ion-batt-cell-model)
 Characterised a ~89 Ah LiFePO₄ cell from lab data, identified a second-order equivalent-circuit
 model by nonlinear least squares, and validated it on an unseen dynamic profile
