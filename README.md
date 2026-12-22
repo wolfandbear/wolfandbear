@@ -24,6 +24,14 @@ and an nmrshiftdb2 fragment index; exact precision/recall evaluation against pub
 Work in progress: evaluations and expert checks are still running. Source code available on request.
 `Python` `Mistral` `tool calling` `FastAPI` `Modal` `RDKit` `evals`
 
+<table>
+<tr>
+<td width="33%"><a href="images/interphase/home.png"><img src="images/interphase/home.png" alt="Interphase home page: lithium-ion cell with the SEI layer and battery-health curves"></a><br><sub>The problem: the SEI layer decides battery lifetime</sub></td>
+<td width="33%"><a href="images/interphase/species.png"><img src="images/interphase/species.png" alt="Species the agent found in an EC/DMC SEI spectrum, with structures and literature sources"></a><br><sub>The agent's answer: molecules found, with structures and sources</sub></td>
+<td width="33%"><a href="images/interphase/peak-matches.png"><img src="images/interphase/peak-matches.png" alt="Per-peak candidates from the reference library and nmrshiftdb2 fragments"></a><br><sub>Every peak: library matches and database fragments</sub></td>
+</tr>
+</table>
+
 ### [LFP Cell Characterisation & 2-RC Model](https://github.com/wolfandbear/Li-ion-batt-cell-model)
 Characterised a ~89 Ah LiFePO₄ cell from lab data, identified a second-order equivalent-circuit
 model by nonlinear least squares, and validated it on an unseen dynamic profile
