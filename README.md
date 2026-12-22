@@ -15,8 +15,9 @@ background in battery chemistry, solid-state NMR and computational chemistry.
 
 ## Featured projects
 
-### SEI NMR Assignment Agent · [live demo](https://adot--sei-nmr-agent-web.us-east.modal.run)
-An LLM agent that automates my PhD workflow: given a battery's electrolyte and the peaks of a solid-state NMR
+### Interphase: an AI chemist for battery ageing · [live demo](https://adot--sei-nmr-agent-web.us-east.modal.run)
+Identifies the molecules that form inside ageing lithium-ion batteries, from solid-state NMR spectra. An LLM agent
+that automates my PhD workflow: given a battery's electrolyte and the peaks of a solid-state NMR
 spectrum of the solid electrolyte interphase, it finds which decomposition products explain them, with structures
 and literature sources for every candidate. Mistral tool calling over a curated reference library, formation rules
 and an nmrshiftdb2 fragment index; exact precision/recall evaluation against published assignments; FastAPI on Modal.
