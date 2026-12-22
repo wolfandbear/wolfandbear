@@ -20,7 +20,7 @@ An LLM agent that automates my PhD workflow: given a battery's electrolyte and t
 spectrum of the solid electrolyte interphase, it finds which decomposition products explain them, with structures
 and literature sources for every candidate. Mistral tool calling over a curated reference library, formation rules
 and an nmrshiftdb2 fragment index; exact precision/recall evaluation against published assignments; FastAPI on Modal.
-Source code available on request.
+Work in progress: evaluations and expert checks are still running. Source code available on request.
 `Python` `Mistral` `tool calling` `FastAPI` `Modal` `RDKit` `evals`
 
 ### [LFP Cell Characterisation & 2-RC Model](https://github.com/wolfandbear/Li-ion-batt-cell-model)
